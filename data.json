@@ -1,19 +1,19 @@
 {
   "ok": true,
-  "generated_at": "2026-12-09T14:50:44.573616+00:00",
+  "generated_at": "2026-12-10T05:20:19.367895+00:00",
   "ounce": {
-    "price": 3787.69,
-    "change": 24.59,
+    "price": 3799.13,
+    "change": 49.78,
     "direction": "high"
   },
   "usd_rial": {
-    "price": 2904000.0,
-    "change": 9000.0,
-    "direction": "high"
+    "price": 2911000.0,
+    "change": 0.0,
+    "direction": ""
   },
   "gold18_rial": {
-    "price": 264202000.0,
-    "change": 2754000.0,
-    "direction": "high"
+    "price": 263428000.0,
+    "change": 0.0,
+    "direction": ""
   }
 }
