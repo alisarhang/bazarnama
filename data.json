@@ -1,5 +1,7 @@
 {
-  "ok": true,
+  "ok": false,
+  "error": "The read operation timed out",
+  "last_attempt_at": "2026-12-16T15:01:28.863233+00:00",
   "generated_at": "2026-12-16T03:54:04.161915+00:00",
   "ounce": {
     "price": 3685.23,
