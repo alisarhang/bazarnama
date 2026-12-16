@@ -1,21 +1,19 @@
 {
-  "ok": false,
-  "error": "The read operation timed out",
-  "last_attempt_at": "2026-12-16T15:01:28.863233+00:00",
-  "generated_at": "2026-12-16T03:54:04.161915+00:00",
+  "ok": true,
+  "generated_at": "2026-12-16T22:35:21.540333+00:00",
   "ounce": {
-    "price": 3685.23,
-    "change": 25.91,
+    "price": 3628.24,
+    "change": 82.9,
     "direction": "low"
   },
   "usd_rial": {
-    "price": 2855000.0,
-    "change": 0.0,
-    "direction": ""
+    "price": 2875000.0,
+    "change": 20000.0,
+    "direction": "high"
   },
   "gold18_rial": {
-    "price": 248001000.0,
-    "change": 0.0,
-    "direction": ""
+    "price": 250577000.0,
+    "change": 2576000.0,
+    "direction": "high"
   }
 }
