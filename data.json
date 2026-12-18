@@ -1,10 +1,10 @@
 {
   "ok": true,
-  "generated_at": "2026-12-18T19:57:09.148826+00:00",
+  "generated_at": "2026-12-18T23:27:07.579679+00:00",
   "ounce": {
-    "price": 3646.0,
-    "change": 62.67,
-    "direction": "low"
+    "price": 3654.53,
+    "change": 0.42,
+    "direction": "high"
   },
   "usd_rial": {
     "price": 2865000.0,
